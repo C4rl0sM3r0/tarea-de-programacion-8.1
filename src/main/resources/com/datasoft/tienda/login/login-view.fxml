@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<StackPane xmlns="http://javafx.com/javafx"
+           xmlns:fx="http://javafx.com/fxml"
+           fx:controller="com.datasoft.tienda.login.LoginController"
+           stylesheets="@login-view.css">
+
+    <VBox alignment="CENTER" spacing="15" styleClass="login-panel">
+
+        <Label text="INICIAR SESIÓN" styleClass="title"/>
+
+        <TextField promptText="Usuario" styleClass="input-field"/>
+        <PasswordField promptText="Contraseña" styleClass="input-field"/>
+
+        <Button text="INGRESAR"
+                styleClass="login-btn"
+                onAction="#login"/>
+
+    </VBox>
+
+</StackPane>
