@@ -1,2 +1,3 @@
 Calificación: 2/3
 Son 3 formularios (Dashboard - login - producto), solo hizo dos.
+Mejore el diseño.
